@@ -20,12 +20,12 @@ public class Cancion implements Reproducible {
 	@Override
 	public void reproducir() {
 		// TODO: implementar según la pista de arriba.
-		throw new UnsupportedOperationException("TODO: completar reproducir() en Cancion");
+		System.out.println("Reproduciendo canción: " + this.titulo + " ("+ this.duracionSegundos +"s)");
 	}
 
 	@Override
 	public void detener() {
 		// TODO: implementar según la pista de arriba.
-		throw new UnsupportedOperationException("TODO: completar detener() en Cancion");
+		System.out.println("Canción detenida: <" + this.titulo + ">");
 	}
 }
