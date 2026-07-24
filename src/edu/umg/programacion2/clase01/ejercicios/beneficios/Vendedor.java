@@ -22,7 +22,7 @@ public class Vendedor implements Bonificable {
 	@Override
 	public double calcularBono(double salarioBase) {
 		// TODO: reemplazar esta línea por la fórmula correcta.
-		throw new UnsupportedOperationException("TODO: completar calcularBono() en Vendedor");
+		return (this.numeroVentas >= 10) ? salarioBase*0.15 : salarioBase*0.05;
 	}
 
 	public String getNombre() {

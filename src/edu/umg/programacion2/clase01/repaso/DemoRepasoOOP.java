@@ -1,6 +1,5 @@
 package edu.umg.programacion2.clase01.repaso;
 
-import java.util.ArrayList;
 import java.util.LinkedList;
 import java.util.List;
 
